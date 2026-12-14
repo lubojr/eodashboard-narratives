@@ -175,10 +175,4 @@ However, the experiment highlighted specific technical barriers that, if address
 - PANGAEA: A Global and Inclusive Benchmark for Geospatial Foundation Models [Access paper](https://arxiv.org/abs/2412.04204).
 - CROMA Geospatial Foundational Model. [Access paper](https://arxiv.org/abs/2311.00566).
 - Carlo Marin et al., 2020.[Access paper](https://tc.copernicus.org/articles/14/935/2020/).
--  Vickers et al., 2022. [Access paper](https://doi.org/10.3389/feart.2022.868945). 
-
-
-
-
-
-
+-  Vickers et al., 2022. [Access paper](https://doi.org/10.3389/feart.2022.868945).
